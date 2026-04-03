@@ -1,0 +1,5 @@
+{
+  "name": "ExplainOps",
+  "description": "A decision-making and explanation tool for DevOps. Instantly understand what broke, why, and where in your Docker environments.",
+  "requestFramePermissions": []
+}
